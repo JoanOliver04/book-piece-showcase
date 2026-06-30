@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📚 Book Piece
+<img src="docs/assets/logo.png" alt="Book Piece logo" width="120"/>
+
+# Book Piece
 
 ### A digital marketplace and reading companion for books, comics and manga.
 
