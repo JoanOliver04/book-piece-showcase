@@ -28,7 +28,7 @@
 > The application's source code is kept **private**. This repository exists to present the product, its
 > architecture, the technologies used and the engineering behind it — without publishing the implementation.
 >
-> Book Piece is my **final project (Proyecto Final)** for the second year of the Spanish higher vocational
+> Book Piece is my **final project** for the second year of the Spanish higher vocational
 > diploma in **Web Application Development — *Desarrollo de Aplicaciones Web (DAW)***.
 
 ---
@@ -306,8 +306,8 @@ flowchart LR
   user can only edit or delete their own review).
 
 > [!NOTE]
-> As a course project, the session token is intentionally simple rather than a signed JWT — hardening the auth
-> layer is the first [future improvement](#future-improvements).
+> As a course project, the session token is intentionally simple rather than a signed JWT, and authorization is
+> enforced on the operations that affect data integrity rather than on every route.
 
 ---
 
@@ -414,16 +414,6 @@ A few decisions that shaped the project, and what they taught me.
   login/logout instantly app-wide — no heavier dependency for this scope.
 - **Data model first.** Custom *and* ranked lists, the reading journal and the social graph each needed their
   own tables. Modelling them up front kept the API small and predictable.
-
----
-
-## Future improvements
-
-- [ ] Replace the simple session token with **signed JWTs** and enforce authorization on **every** endpoint.
-- [ ] Move configuration and secrets to **environment variables**.
-- [ ] Add an **automated test suite** (unit + API integration) on both sides.
-- [ ] Introduce **pagination and indexing** on the largest catalogue/notification queries.
-- [ ] Set up **CI** (lint, type-check, build) and containerised local development.
 
 ---
 
